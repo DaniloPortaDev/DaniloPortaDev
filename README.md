@@ -1,5 +1,3 @@
-# 👋 Olá, eu sou o Danilo Porta
-
 💻 Estudante de Análise e Desenvolvimento de Sistemas
 🚀 Focado em desenvolvimento web e criação de aplicações práticas
 📍 Santos, SP
