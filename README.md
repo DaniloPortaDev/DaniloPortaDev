@@ -18,7 +18,6 @@ Busco minha primeira oportunidade como desenvolvedor para evoluir minhas habilid
 * HTML
 * CSS
 * JavaScript
-* Python
 * Git e GitHub
 
 ---
